@@ -1,6 +1,9 @@
 @import "tailwindcss";
 
 @theme {
+  /* attribution */
+  --color-blue-footer: hsl(228, 45%, 44%);
+
   /* colors */
   /* Primary */
   --color-purple-50: hsl(260, 100%, 95%);
@@ -8,12 +11,40 @@
   --color-purple-500: hsl(263, 55%, 52%);
   /* Neutral */
   --color-white: hsl(0, 0%, 100%);
-  --color-grey-100: hsl(214, 17%, 92%);
-  --color-grey-200: hsl(0, 0%, 81%);
-  --color-grey-400: hsl(224, 10%, 45%);
-  --color-grey-500: hsl(217, 19%, 35%);
+  --color-gray-white: hsl(300, 5%, 96%);
+  --color-gray-100: hsl(214, 17%, 92%);
+  --color-gray-200: hsl(0, 0%, 81%);
+  --color-gray-400: hsl(224, 10%, 45%);
+  --color-gray-500: hsl(217, 19%, 35%);
   --color-dark-blue-500: hsl(219, 29%, 14%);
   --color-black: hsl(0, 0%, 7%);
   /* Typography */
+  /* font */
   --font-barlow: "Barlow Semi Condensed", sans-serif;
+  /* font sizing  */
+  --text-present-1: 20px;
+  --text-present-1--line-height: 120%;
+
+  --text-present-2: 13px;
+  --text-present-2-line-height: 110%;
+
+  --text-present-3: 13px;
+  --text-present-3--line-height: 140%;
+
+  --text-present-4: 11px;
+  --text-present-4--line-height: 110%;
+
+  /* spacing */
+  --spacing-50: 4px;
+  --spacing-100: 8px;
+  --spacing-200: 16px;
+  --spacing-300: 24px;
+  --spacing-400: 32px;
+  --spacing-500: 40px;
+
+  /* border radius  */
+  --radius-1xl: 8px;
+
+  /* shadow  */
+  --shadow-br: 35px 35px 35px rgba(0, 0, 0, 0.13);
 }
