@@ -21,7 +21,7 @@ npm-debug.log*
 # Testing
 /coverage
 
-# Production
+#Production
 /build
 /.next
 /out
