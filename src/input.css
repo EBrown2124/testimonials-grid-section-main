@@ -22,29 +22,29 @@
   /* font */
   --font-barlow: "Barlow Semi Condensed", sans-serif;
   /* font sizing  */
-  --text-present-1: 20px;
+  --text-present-1: 1.25rem;
   --text-present-1--line-height: 120%;
 
-  --text-present-2: 13px;
+  --text-present-2: 0.8125rem;
   --text-present-2--line-height: 110%;
 
-  --text-present-3: 13px;
+  --text-present-3: 0.8125rem;
   --text-present-3--line-height: 140%;
 
-  --text-present-4: 11px;
+  --text-present-4: 0.6875rem;
   --text-present-4--line-height: 110%;
 
   /* spacing */
-  --spacing-50: 4px;
-  --spacing-100: 8px;
-  --spacing-200: 16px;
-  --spacing-300: 24px;
-  --spacing-400: 32px;
-  --spacing-500: 40px;
+  --spacing-50: 0.25rem;
+  --spacing-100: 0.5rem;
+  --spacing-200: 1rem;
+  --spacing-300: 1.5rem;
+  --spacing-400: 2rem;
+  --spacing-500: 2.5rem;
 
   /* border radius  */
-  --radius-cr-1: 8px;
+  --radius-cr-1: 0.5rem;
 
   /* shadow  */
-  --shadow-br: 35px 35px 35px rgba(0, 0, 0, 0.13);
+  --shadow-br: 2.1875rem 2.1875rem 2.1875rem rgba(0, 0, 0, 0.13);
 }
