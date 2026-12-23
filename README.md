@@ -10,9 +10,10 @@
 - Semantic HTML5 markup
 - TailwindCSS
 - Flexbox
+- Grid
 - Mobile-first workflow
 - [TailwindCSS](https://tailwindcss.com/docs/installation/tailwind-cli) - TailwindCSS Docs
 
 ### What I learned
 
-Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
+With this project I use and learn TailwindCSS. Learning TailwindCSS was challenge, what the most challenging is working from moblie view to desktop view, In the beginning I was working from desktop view to moblie view, then reading tailwindcss stuff in stackoverflow from there it somewhat clicked
